@@ -78,11 +78,13 @@ Zhan Ling, Kang Liu, **Kai Yan**, Yifan Yang, Weijian Lin, Ting-Han Fan, Lingfen
 
 # Working Experiences
 
-I worked in the **Apple AIML team** mentored by <a href="https://www.philkr.net/" title="Phillip">Prof. Philipp Krähenbühl</a> from May 2025 to Aug. 2025. 
+I worked in **NVIDIA ASPIRE (Alpamayo team)**, mentored by <a href="https://www.borisivanovic.com/" title="Boris">Dr. Boris Ivanovic</a> from May 2026 to Oct 2026.
 
-Prior to that, I worked in **ByteDance Seed** mentored by <a href="https://www.linkedin.com/in/jiecao-chen-65352266/" title="JieCao Chen">Dr. JieCao Chen</a> from Jun. 2024 to May 2025.
+Prior to that, I worked in the **Apple AIML team** mentored by <a href="https://www.philkr.net/" title="Phillip">Prof. Philipp Krähenbühl</a> from May 2025 to Aug. 2025. 
 
-I also worked in **Microsoft Research Asia** mentored by <a href="https://www.microsoft.com/en-us/research/people/jiey/" title="Jie Yan">Dr. Jie Yan</a> and <a href="https://scholar.google.com/citations?user=MfJGmUUAAAAJ&hl=zh-CN" title="Chuan Luo">Chuan Luo</a> from Sept. 2020 to Jun. 2021, and was awarded *Stars of Tomorrow*.
+Also, I worked in **ByteDance Seed** mentored by <a href="https://www.linkedin.com/in/jiecao-chen-65352266/" title="JieCao Chen">Dr. JieCao Chen</a> from Jun. 2024 to May 2025.
+
+During my undergrad years, I worked in **Microsoft Research Asia** mentored by <a href="https://www.microsoft.com/en-us/research/people/jiey/" title="Jie Yan">Dr. Jie Yan</a> and <a href="https://scholar.google.com/citations?user=MfJGmUUAAAAJ&hl=zh-CN" title="Chuan Luo">Chuan Luo</a> from Sept. 2020 to Jun. 2021, and was awarded *Stars of Tomorrow*.
 
 <br>
 # Teaching Experiences
