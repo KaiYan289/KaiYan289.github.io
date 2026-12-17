@@ -42,6 +42,10 @@ You can check my <a href="My_resume.pdf" title="CV">CV</a>, <a href="https://git
 
 # Publications 
 
+**Kai Yan** et al. Vision-Language-Action Autonomous Driving Agent with Language-based Memory. In *ICLR*, 2027.<a href="https://arxiv.org/abs/2609.38641" title="AD-Memo">[PDF]</a>
+
+**Kai Yan**, Alexander G. Schwing and Yuxiong Wang. Boosting Reinforcement Learning with Verifiable Rewards via Randomly Selected Few-Shot Guidance. In *ICLR*, 2027. <a href="https://arxiv.org/abs/2605.15012" title="FEST">[PDF]</a> (Oral recommendation by AC @ AI4Math Workshop on ICML 2026)
+
 Siqi Yang, **Kai Yan**, Alexander G. Schwing and Yuxiong Wang. Latent Wasserstein Adversarial Imitation Learning. In *ICLR*, 2026. <a href="https://arxiv.org/pdf/2603.05440" title="LWAIL">[PDF]</a><a href="https://jackyyang258.github.io/projects/lwail/">[Website]</a>
 
 **Kai Yan**, Yufei Xu, Zhengyin Du, Xuesong Yao, Zheyu Wang, Xiaowen Guo, Jiecao Chen. Recitation over Reasoning: How Cutting-Edge Language Models Can Fail on Elementary School-Level Reasoning Problems? In *IJCNLP-AACL*, 2025. <a href="https://arxiv.org/abs/2504.00509" title="RoR-Bench">[PDF]</a><a href="https://huggingface.co/papers/2504.00509" title="RoR-Bench">[HuggingFace]</a>
@@ -64,10 +68,6 @@ Andy Zhou, **Kai Yan**, Michal Shlapentokh-Rothman, Haohan Wang, Yuxiong Wang. L
 
 # Preprints
 
-**Kai Yan** et al. Vision-Language-Action Autonomous Driving Agent with Language-based Memory. *arXiv: 2609.38641*, 2026.<a href="https://arxiv.org/abs/2609.38641" title="AD-Memo">[PDF]</a>
-
-**Kai Yan**, Alexander G. Schwing and Yuxiong Wang. Boosting Reinforcement Learning with Verifiable Rewards via Randomly Selected Few-Shot Guidance. *arXiv: 2605.15012*, 2026. <a href="https://arxiv.org/abs/2605.15012" title="FEST">[PDF]</a> (Oral recommendation by AC @ AI4Math Workshop on ICML 2026)
-
 Zhan Ling, Kang Liu, **Kai Yan**, Yifan Yang, Weijian Lin, Ting-Han Fan, Lingfeng Shen, Zhengyin Du, Jiecao Chen. LongReason: A Synthetic Long-Context Reasoning Benchmark via Context Expansion. *arXiv:2501.15089*, 2025. <a href="https://arxiv.org/abs/2501.15089" title="LongReason">[PDF]</a>
 
 **Kai Yan\***, Zhenggang Tang\*, Liting Sun, Wei Zhan, Changliu Liu. A Microscopic Pandemic Simulator for Pandemic Prediction Using Scalable Million-Agent Reinforcement Learning. *arXiv:2108.06589*, 2021.<a href="https://arxiv.org/abs/2108.06589" title="MARL">[PDF]</a> 
@@ -80,7 +80,7 @@ Zhan Ling, Kang Liu, **Kai Yan**, Yifan Yang, Weijian Lin, Ting-Han Fan, Lingfen
 
 I worked in **NVIDIA ASPIRE (Alpamayo team)**, mentored by <a href="https://www.borisivanovic.com/" title="Boris">Dr. Boris Ivanovic</a> from May 2026 to Oct 2026.
 
-Prior to that, I worked in the **Apple AIML team** mentored by <a href="https://www.philkr.net/" title="Phillip">Prof. Philipp Krähenbühl</a> from May 2025 to Aug. 2025. 
+Prior to that, I worked in the **Apple AIML team** mentored by <a href="https://www.philkr.net/" title="Philipp">Prof. Philipp Krähenbühl</a> from May 2025 to Aug. 2025. 
 
 Also, I worked in **ByteDance Seed** mentored by <a href="https://www.linkedin.com/in/jiecao-chen-65352266/" title="JieCao Chen">Dr. JieCao Chen</a> from Jun. 2024 to May 2025.
 
